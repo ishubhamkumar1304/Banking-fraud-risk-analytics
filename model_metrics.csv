@@ -1,0 +1,2 @@
+input_rows,valid_rows,rejected_rows,train_rows,test_rows,total_amount,labeled_review,flagged_test,precision,recall,f1,roc_auc,average_precision,tn,fp,fn,tp
+1200,1200,0,840,360,3966649.56,128,151,0.0927,0.3684,0.1481,0.5187,0.1365,185,137,24,14

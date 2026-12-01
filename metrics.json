@@ -1,0 +1,19 @@
+{
+  "input_rows": 1200,
+  "valid_rows": 1200,
+  "rejected_rows": 0,
+  "train_rows": 840,
+  "test_rows": 360,
+  "total_amount": 3966649.56,
+  "labeled_review": 128,
+  "flagged_test": 151,
+  "precision": 0.0927,
+  "recall": 0.3684,
+  "f1": 0.1481,
+  "roc_auc": 0.5187,
+  "average_precision": 0.1365,
+  "tn": 185,
+  "fp": 137,
+  "fn": 24,
+  "tp": 14
+}

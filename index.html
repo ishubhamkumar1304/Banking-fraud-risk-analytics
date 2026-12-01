@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banking Analytics | Transaction Review</title><link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<aside><div class="brand"><span>BA</span><div>Banking<br><strong>Analytics</strong></div></div>
+<nav><a href="#overview">Overview</a><a href="#activity">Transaction activity</a><a href="#evaluation">Model evaluation</a></nav>
+<p class="signature">Portfolio project<br>Shubham Kumar</p></aside>
+<main id="overview">
+<header><div><div class="eyebrow">TRANSACTION INTELLIGENCE</div><h1>Transaction review analytics</h1><p>Transaction activity, reporting and held-out classifier evaluation.</p></div><span class="badge">Synthetic dataset</span></header>
+<section class="kpis" id="kpis"></section>
+<section class="grid" id="activity">
+<article class="card"><h2>Monthly transaction volume</h2><p>Validated transactions by reporting month</p><div id="months" class="bars"></div></article>
+<article class="card"><h2>Channel breakdown</h2><p>Transaction counts and aggregate value</p><div id="channels"></div></article>
+</section>
+<section id="evaluation" class="grid">
+<article class="card"><h2>Held-out evaluation</h2><p>Independent test partition</p><div id="model" class="bars"></div><p class="note">A weak synthetic baseline illustrates why accuracy alone is insufficient. This prototype requires substantially stronger validation before any real-world use.</p></article>
+<article class="card"><h2>Confusion matrix</h2><p>Predicted and reference review labels</p><div class="matrix" id="matrix"></div><p class="note">Results are for educational demonstration only.</p></article>
+</section>
+<section class="card"><div class="heading"><div><h2>Monthly reporting</h2><p>Filter the aggregate transaction summary.</p></div><label>Month <select id="month-filter"><option value="">All months</option></select></label></div><div class="scroll"><table><thead><tr><th>Month</th><th>Transactions</th><th>Total amount (INR)</th><th>Review labels</th></tr></thead><tbody id="monthly-table"></tbody></table></div></section>
+<footer>Reproducible portfolio demonstration · Python • SQL • Machine learning · No real banking records</footer>
+</main></body></html>
